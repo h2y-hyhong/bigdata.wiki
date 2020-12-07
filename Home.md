@@ -7,3 +7,5 @@
 | NameNode | http://nn_host:port/ | Default HTTP port is 9870. |
 | ResourceManager | http://rm_host:port/ | Default HTTP port is 8088. |
 | MapReduce JobHistory Server | http://jhs_host:port/ | Default HTTP port is 19888.|
+
+[hive-3.1.2](https://github.com/h2y-hyhong/bigdata/wiki/hive-3.1.2)
